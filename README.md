@@ -42,3 +42,6 @@ The goal was to understand how each scan behaves on the network, how TCP flags d
 ## Outcome
 
 The lab successfully demonstrated the differences between TCP Connect, SYN, and Aggressive scans, and validated the results through Wireshark analysis.
+## Author
+
+Nouman J Nizami
